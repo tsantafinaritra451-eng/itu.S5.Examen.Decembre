@@ -36,8 +36,8 @@
 
 ## Étiquettes de fin de niveau posées par moi
 
-| Niveau | Étiquette Git | Hash |
-|---|---|---|
-| 1 | `niveau-1` | |
-| 2 | `niveau-2` | |
-| 3 | `niveau-3` | |
+| Niveau | Étiquette Git | Hash      |
+| ------ | ------------- | --------- |
+| 1      | `niveau-1`    | `a295811` |
+| 2      | `niveau-2`    | `afe354a` |
+| 3      | `niveau-3`    |           |
