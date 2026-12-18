@@ -37,6 +37,7 @@ class Validation {
         }
         return [];
     }
+    
     public static function erreursDemande(array $demande, ?array $bungalow, string $aujourdhui): array {
         $arrivee = $demande['arrivee'];
         $depart = $demande['depart'];

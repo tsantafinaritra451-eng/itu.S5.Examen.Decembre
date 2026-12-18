@@ -21,6 +21,8 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 1   | 18/12 11:27             | 1      | Ajout de la validation des dates (R1)       | `9ecf56d`      |                     |                                       |
 | 2   | 18/12 11:34             | 1      | Ajout du contrôle de durée et d'adulte (R4) | `83b3ff6`      |                     |                                       |
 | 3   | 18/12 11:38             | 1      | Ajout du contrôle de capacité (R3)          | `a49e913`      |                     |                                       |
+| 4   | 18/12 11:43             | 1      | function erreurDemande                      | `604ce35`      |                     |                                       |
+
 
 ## Relectures croisées
 
