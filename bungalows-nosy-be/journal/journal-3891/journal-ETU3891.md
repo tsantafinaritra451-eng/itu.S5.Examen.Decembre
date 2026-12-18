@@ -2,7 +2,7 @@
 
 **Nom et prénom :** VOHITRINIAVO Tommy Armel
 **Numéro étudiant :** ETU3891
-**Binôme avec :** NOM Prénom (ETU4590)
+**Binôme avec :** RAMAROMANANA Tsanta MAhery Finaritra Ramarofaritra (ETU4590)
 
 ## Mode d'emploi
 
