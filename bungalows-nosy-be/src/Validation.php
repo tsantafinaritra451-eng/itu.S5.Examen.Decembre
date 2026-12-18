@@ -30,4 +30,12 @@ class Validation {
         return $erreur;
     }
 
+    public static function erreurCapacite(int $adultes, int $enfants, int $capacite) {
+        $places = $adultes + intdiv($enfants + 1, 2);
+        if($places > $capacite) {
+            return ["Capacite depasse : $places places necessaires pour un bungalow de $capacite"];        
+        }
+        return [];
+    }
+
 }
