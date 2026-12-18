@@ -19,8 +19,8 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 | N° | Heure | Outil et modèle | Demande (résumé en une phrase) | Réponse : gardée, modifiée ou rejetée | Vos modifications | Vérification faite (jeu d'essai, relecture) | Hash du commit |
 |---|---|---|---|---|---|---|---|
 | 0 | 11:48 | Chatgpt | comment combier deux requete | Gardée | il m'a appris la notion de UNION ALL et je l'ai integrer pour combiener la requete qui recupère la reservation et la facture pour la disponibilite(R2) | Tableau de l'énoncé : 4 cas sur 4 | `c1f9fcc` |
-| 1 |13:25 |chatgpt | comment arrondisser 0.5 pour avoir montant malagasy| gardée | j'ai ajouter PHP_ROUND_HALF_UP | | |
-| 2 | | | | | | | |
+| 1 |13:25 |chatgpt | comment arrondisser 0.5 pour avoir montant malagasy| gardée | j'ai ajouter PHP_ROUND_HALF_UP |relecture | `26e443f` |
+| 2 | 15:40| chatgpt | comment faire la notion de transaction| Gardée| il m'a donnée une notion de BEGIN IMMEDIATE, ainsi que les commit et les rollback pour revenir au cas d'erreur | | |
 | 3 | | | | | | | |
 
 ## Bilan personnel (trois à cinq lignes)
@@ -31,5 +31,5 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 
 ## Déclaration
 
-- [ ] Ce journal est complet : tous les usages de l'IA qui ont influencé mon travail y figurent.
-- [ ] Je peux expliquer l'ensemble du code livré.
+- [x] Ce journal est complet : tous les usages de l'IA qui ont influencé mon travail y figurent.
+- [x] Je peux expliquer l'ensemble du code livré.

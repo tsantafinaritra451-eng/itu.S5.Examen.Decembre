@@ -152,7 +152,7 @@ class Devis
         $resultat['net'] = $net;
         $resultat['taxe'] = $taxe;
         $resultat['verse'] = $acompte;
-
+        $resultat['reservable'] = true;
         return $resultat;
     }
 }

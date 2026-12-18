@@ -20,7 +20,7 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 |---|---|---|---|---|---|---|---|
 | 0 | *(exemple)* 11h10 | Assistant X, modèle Y | Condition de chevauchement de deux périodes | Modifiée | `<=` remplacé par `<` après le tableau à la main | Tableau de l'énoncé : 4 cas sur 4 | `a1b2c3d` |
 | 1 | 12:00 | Claude navigateur | cree moi un essai.php que je puisse faire le test dans le terminal | garder | | | `13b41f6` |
-| 2 | | | | | | | |
+| 2 | 15:33 | Claude | cree moi un essai2.php a partir des donnee dans le tp.md pour un test rapide sur le terminal | garder | | |  |
 | 3 | | | | | | | |
 
 ## Bilan personnel (trois à cinq lignes)
@@ -31,5 +31,5 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 
 ## Déclaration
 
-- [ ] Ce journal est complet : tous les usages de l'IA qui ont influencé mon travail y figurent.
-- [ ] Je peux expliquer l'ensemble du code livré.
+- [x] Ce journal est complet : tous les usages de l'IA qui ont influencé mon travail y figurent.
+- [x] Je peux expliquer l'ensemble du code livré.
