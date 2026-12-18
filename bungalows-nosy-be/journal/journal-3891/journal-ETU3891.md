@@ -43,9 +43,8 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 3      | `54ac89c` | La transaction commence par `BEGIN IMMEDIATE`; le devis, le contrôle de disponibilité et l'insertion sont dans la transaction, avec `ROLLBACK` en cas de refus ou d'exception. | Aucun correctif nécessaire repéré. |
 
 ## Étiquettes de fin de niveau posées par moi
-
 | Niveau | Étiquette Git | Hash      |
 | ------ | ------------- | --------- |
 | 1      | `niveau-1`    | `a295811` |
 | 2      | `niveau-2`    | `afe354a` |
-| 3      | `niveau-3`    |           |
+| 3      | `niveau-3`    | `756b85e` |
