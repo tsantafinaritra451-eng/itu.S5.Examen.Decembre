@@ -22,10 +22,11 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 2   | 18/12 11:34             | 1      | Ajout du contrôle de durée et d'adulte (R4)      | `83b3ff6`      | Vanille 0/1 : un adulte : il faut au moins un adulte                                   |                                       |
 | 3   | 18/12 11:38             | 1      | Ajout du contrôle de capacité (R3)               | `a49e913`      | Vanille 2/5 : capacité : Capacite depasse : 5 places necessaires pour un bungalow de 4 |                                       |
 | 4   | 18/12 11:43             | 1      | function erreurDemande                           | `604ce35`      |                                                                                        |                                       |
-| 5   | 18/12 12:51             | 2      | Ajout des saisons et du prix d'une nuit (R5, R6) | `96e0214`      |                                                                                        |                                       |
-| 6   | 18/12 12:58             | 2      | Ajout du séjour minimal (R7)                     | `f98f5bd`      |                                                                                        |                                       |
+| 5   | 18/12 12:51             | 2      | Ajout des saisons et du prix d'une nuit (R5, R6) | `96e0214`      | Vanille, 4 → 7 février 2027: exemple A : 3 nuits, 612000 : 612000                      |                                       |
+| 6   | 18/12 12:58             | 2      | Ajout du séjour minimal (R7)                     | `f98f5bd`      | saison du 2027-09-15 = 150                                                             |                                       |
 | 7   | 18/12 13:07             | 2      | Branchement du devis dans POST /devis            | `90a58b2`      |                                                                                        |                                       |
-| 8   | 18/12 13:25             | 2      | Journal                                          | `b20d3f1`      |                                                                                        |                                       | 
+| 8   | 18/12 13:25             | 2      | Journal                                          | `b20d3f1`      |                                                                                        |                                       |
+
 
 
 
@@ -41,8 +42,8 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 ## Étiquettes de fin de niveau posées par moi
 
-| Niveau | Étiquette Git | Hash |
-| ------ | ------------- | ---- |
-| 1      | `niveau-1`    |      |
-| 2      | `niveau-2`    |      |
-| 3      | `niveau-3`    |      |
+| Niveau | Étiquette Git | Hash      |
+| ------ | ------------- | --------- |
+| 1      | `niveau-1`    | `a295811` |
+| 2      | `niveau-2`    | `afe354a` |
+| 3      | `niveau-3`    |           |
