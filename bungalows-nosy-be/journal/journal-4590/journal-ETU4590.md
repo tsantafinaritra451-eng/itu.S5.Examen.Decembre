@@ -26,9 +26,9 @@
 
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 | `604ce35` | À signaler : le contrôle teste `depart < arrivee`, donc il accepte un départ égal à l'arrivée ; R1 exige un départ strictement après l'arrivée. | Aucun commit de correction repéré. |
+| 2 | `90a58b2` | Le devis affiche le net et la taxe séparément, mais la ligne du total (`net + taxe`) demandée dans le sujet manque. | Aucun commit de correction repéré. |
+| 3 | `a04fc25` | Le calcul de la pénalité se base sur la haute saison de la nuit d'arrivée et double les seuils ; la mise à jour conserve la réservation avec le statut `ANNULEE`. | Aucun correctif nécessaire repéré. |
 
 ## Étiquettes de fin de niveau posées par moi
 

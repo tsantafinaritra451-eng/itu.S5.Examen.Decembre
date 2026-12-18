@@ -25,6 +25,7 @@
 - `Tarif` : calcule les tarifs par nuit selon la saison et le jour de la semaine, et le séjour minimal.
 - `Taxe` : calcule la taxe de séjour sur les adultes et les sept premières nuits au plus.
 - `Validation` : contrôle la validité des dates, la durée, le nombre d’adultes et la capacité du bungalow.
+- `Reservation` : insère une réservation confirmée dans la base, avec transaction et verrouillage.
 
 ## Cas limites repérés (au moins 5)
 

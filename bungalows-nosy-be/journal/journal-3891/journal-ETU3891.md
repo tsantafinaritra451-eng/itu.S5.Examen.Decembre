@@ -38,9 +38,9 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
 | ------ | --------- | ------------------------ | ------------------- |
-| 1      |           |                          |                     |
-| 2      |           |                          |                     |
-| 3      |           |                          |                     |
+| 1      | `c1f9fcc` | La requête traite les réservations confirmées et les fermetures avec des bornes strictes, ce qui permet une arrivée le jour d'un départ. | Aucun correctif nécessaire repéré. |
+| 2      | `e28559c` | À signaler : le calcul des 30 % de l'acompte utilise une division flottante, alors que le sujet demande des calculs entiers et un arrondi au millier supérieur. | Aucun commit de correction repéré. |
+| 3      | `54ac89c` | La transaction commence par `BEGIN IMMEDIATE`; le devis, le contrôle de disponibilité et l'insertion sont dans la transaction, avec `ROLLBACK` en cas de refus ou d'exception. | Aucun correctif nécessaire repéré. |
 
 ## Étiquettes de fin de niveau posées par moi
 
