@@ -19,9 +19,10 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | --- | ----------------------- | ------ | ------------------------------------------- | -------------- | -------------------------------------------------------------------------------------- | ------------------------------------- |
 | 0   | *(exemple)* 18/12 10h50 | 1      | Contrôle de capacité (R3)                   | `a1b2c3d`      | Vanille 2/5 : refus                                                                    | Oubli de l'arrondi supérieur, corrigé |
 | 1   | 18/12 11:27             | 1      | Ajout de la validation des dates (R1)       | `9ecf56d`      |                                                                                        |                                       |
-| 2   | 18/12 11:34             | 1      | Ajout du contrôle de durée et d'adulte (R4) | `83b3ff6`      | Vanille 0/1 : un adulte : il faut au moins un adulte                                    |                                       |
+| 2   | 18/12 11:34             | 1      | Ajout du contrôle de durée et d'adulte (R4) | `83b3ff6`      | Vanille 0/1 : un adulte : il faut au moins un adulte                                   |                                       |
 | 3   | 18/12 11:38             | 1      | Ajout du contrôle de capacité (R3)          | `a49e913`      | Vanille 2/5 : capacité : Capacite depasse : 5 places necessaires pour un bungalow de 4 |                                       |
 | 4   | 18/12 11:43             | 1      | function erreurDemande                      | `604ce35`      |                                                                                        |                                       |
+| 5 | 18/12 12:45 | 
 
 
 ## Relectures croisées
