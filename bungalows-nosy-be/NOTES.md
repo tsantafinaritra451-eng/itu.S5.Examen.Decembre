@@ -13,7 +13,18 @@
 
 ## Architecture choisie
 
-Classes créées dans `src/` et rôle de chacune (une ligne par classe).
+- `Acompte` : calcule l’acompte à verser selon le montant net et le délai avant l’arrivée.
+- `Annulation` : vérifie une demande d’annulation, calcule la pénalité et met à jour la réservation.
+- `Base` : ouvre la base SQLite de l’application ou une base en mémoire.
+- `CalculRemise` : choisit la remise applicable et calcule le montant remisé et le net.
+- `Dates` : valide, compare, décale et énumère les dates des nuits d’un séjour.
+- `Devis` : contrôle la demande et construit le devis détaillé du séjour.
+- `Disponibilites` : vérifie en base les réservations et fermetures qui chevauchent le séjour.
+- `Fidelite` : calcule la remise de fidélité à partir des séjours terminés du client.
+- `Remise` : détermine le pourcentage de remise selon la durée du séjour.
+- `Tarif` : calcule les tarifs par nuit selon la saison et le jour de la semaine, et le séjour minimal.
+- `Taxe` : calcule la taxe de séjour sur les adultes et les sept premières nuits au plus.
+- `Validation` : contrôle la validité des dates, la durée, le nombre d’adultes et la capacité du bungalow.
 
 ## Cas limites repérés (au moins 5)
 
