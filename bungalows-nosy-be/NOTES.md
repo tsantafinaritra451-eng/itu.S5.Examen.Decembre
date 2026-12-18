@@ -42,8 +42,23 @@
 | Palier 4              | 0 jour : 100 %          | 0 à 6 jours : 100 %    |
 ## Réponses aux questions
 
-1. 
-2. 
+1. Deux séjours se chevauchent si l’arrivée de chacun est avant le départ de l’autre : `arrivee1 < depart2` et `arrivee2 < depart1`. Si l’une de ces conditions est fausse, les séjours n’ont aucune nuit en commun.
+2. Une arrivée le jour du départ précédent est permise parce que le jour du départ n’est pas une nuit du séjour. Par exemple, un client quitte le bungalow le 14 au matin et le suivant y arrive le 14 après le ménage : leurs séjours ne partagent aucune nuit.
+3. Dans l’exemple C, la remise de fidélité est applicable, mais elle ne se cumule pas avec celle de longue durée : on retient la plus élevée, soit 10 %. Dans l’exemple E, le séjour comprend une nuit de haute saison ; la règle R9 rend alors la remise de fidélité inapplicable, même si le client est fidèle.
+4. La taxe est plafonnée aux sept premières nuits : `2 000 Ar × 2 adultes × 7 nuits = 28 000 Ar`. Les sept nuits suivantes ne génèrent pas de taxe supplémentaire.
+5. Les seuils de pénalité sont doublés si la nuit d’arrivée est en haute saison. Pour une arrivée le 14 juillet, 13 jours avant correspond au palier 7 à 13 jours, donc 30 %. Pour une arrivée le 15 juillet, qui est en haute saison, 13 jours correspond au palier 7 à 13 jours de la grille doublée, donc 70 %.
+6. Un `DELETE` supprimerait l’historique de la réservation. La gérante perdrait notamment les informations sur le client et le séjour réservé, ainsi que les montants versés et les détails financiers de l’annulation (pénalité et remboursement). Le statut `ANNULEE` conserve ces informations tout en libérant le bungalow.
+7. Sans verrou, les deux clients peuvent vérifier avant qu’aucun n’insère :
+
+   ```text
+   Client A : vérifie → disponible
+   Client B : vérifie → disponible
+   Client A : insère la réservation
+   Client B : insère la même réservation
+   ```
+
+   `BEGIN IMMEDIATE` prend le verrou d’écriture avant la vérification. Le second client doit attendre la fin de la première transaction ; après son `COMMIT`, il refait le contrôle, voit la réservation confirmée et est refusé.
+**Question bonus.** Le déclencheur ajoute une protection au niveau de la base et refuse une insertion qui créerait un chevauchement, y compris si elle vient d’un autre programme. Il ne remplace pas `BEGIN IMMEDIATE` : celui-ci verrouille avant le contrôle applicatif et garantit que la vérification et l’enregistrement appartiennent à la même transaction. Le déclencheur est une défense complémentaire.
 
 ## Bogue le plus instructif
 
