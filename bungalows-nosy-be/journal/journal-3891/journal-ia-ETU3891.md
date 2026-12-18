@@ -1,8 +1,8 @@
 # Journal d'usage de l'IA individuel
 
-**Nom et prénom :** NOM Prénom
-**Numéro étudiant :** ETU0000
-**Binôme avec :** NOM Prénom (ETU0000)
+**Nom et prénom :** VOHITRINIAVO Tommy Armel
+**Numéro étudiant :** ETU3891
+**Binôme avec :** RAMAROMANANA Tsanta MAhery Finaritra Ramarofaritra (ETU4590)
 
 ## Règle
 
@@ -19,7 +19,7 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 | N° | Heure | Outil et modèle | Demande (résumé en une phrase) | Réponse : gardée, modifiée ou rejetée | Vos modifications | Vérification faite (jeu d'essai, relecture) | Hash du commit |
 |---|---|---|---|---|---|---|---|
 | 0 | *(exemple)* 11h10 | Assistant X, modèle Y | Condition de chevauchement de deux périodes | Modifiée | `<=` remplacé par `<` après le tableau à la main | Tableau de l'énoncé : 4 cas sur 4 | `a1b2c3d` |
-| 1 | | | | | | | |
+| 1 | 12:00 | Claude navigateur | cree moi un essai.php que je puisse faire le test dans le terminal | garder | | | `13b41f6` |
 | 2 | | | | | | | |
 | 3 | | | | | | | |
 

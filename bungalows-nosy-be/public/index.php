@@ -5,6 +5,12 @@ declare(strict_types=1);
 require __DIR__ . '/../vendor/autoload.php';
 
 use Bungalows\Base;
+use Bungalows\Validation;
+
+
+// À ajouter au niveau 3 : POST /reserver et POST /annuler/@id
+
+Flight::start();
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -54,6 +60,27 @@ Flight::route('GET /', fn () => page());
 
 // À AJOUTER PAR VOUS (voir tp-etudiant.md) :
 //   POST /devis          calcule et affiche le devis, ou les refus
+Flight::route('POST /devis', function () {
+    $saisie = demande();
+
+    $stmt = Base::ouvrir()->prepare('SELECT * FROM bungalow WHERE id = :id');
+    $stmt->execute(['id' => $saisie['id_bungalow']]);
+    $bungalow = $stmt->fetch() ?: null;
+
+    $erreurs = Validation::erreursDemande($saisie, $bungalow, jourDuFormulaire());
+
+    page([
+        'saisie' => $saisie,
+        'resultat' => [
+            'erreurs' => $erreurs,
+            'lignes' => [],
+            'detail' => [],
+            'reservable' => false, // passera à $erreurs === [] au niveau 3, quand /reserver existera
+        ],
+        'message' => $erreurs === [] ? ['type' => 'ok', 'texte' => 'Demande acceptable.'] : null,
+    ]);
+});
+
 //   POST /reserver       enregistre la réservation
 //   POST /annuler/@id    annule une réservation
 
