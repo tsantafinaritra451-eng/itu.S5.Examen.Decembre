@@ -64,52 +64,135 @@ Flight::route('GET /', fn() => page());
 //   POST /devis          calcule et affiche le devis, ou les refus
 Flight::route('POST /devis', function () {
 
-    
 
     $saisie = demande();
 
-
-
-    $stmt = Base::ouvrir()->prepare('SELECT * FROM bungalow WHERE id = :id');
-    $stmt->execute(['id' => $saisie['id_bungalow']]);
-    $bungalow = $stmt->fetch() ?: null;
-
-    $erreurs = Validation::erreursDemande($saisie, $bungalow, jourDuFormulaire());
-    
-    $estDisponible = new Disponibilites(Base::ouvrir());
-
-    $estDisponible = $estDisponible->estDisponible(
-        $saisie['id_bungalow'],
-        $saisie['arrivee'],
-        $saisie['depart']
+    $resultat = Devis::devis(
+        Base::ouvrir(),
+        $saisie,
+        jourDuFormulaire()
     );
 
-    if (!$estDisponible) {
-        $erreurs[] = "Ce bungalow n'est pas disponible pour ces dates.";
-    }
-
-
-    page([
-        'saisie' => $saisie,
-        'resultat' => [
-            'erreurs' => $erreurs,
-            'lignes' => [],
-            'detail' => [],
-            'reservable' => false, // passera à $erreurs === [] au niveau 3, quand /reserver existera
-        ],
-        'message' => $erreurs === [] ? ['type' => 'ok', 'texte' => 'Demande acceptable.'] : null,
-    ]);
-
-
-    $saisie = demande();
-    $resultat = Devis::devis(Base::ouvrir(), $saisie, jourDuFormulaire());
     page([
         'saisie' => $saisie,
         'resultat' => $resultat,
-        'message' => $resultat['erreurs'] === [] ? ['type' => 'ok', 'texte' => 'Devis calculé.'] : null,
+        'message' => $resultat['erreurs'] === []
+            ? ['type' => 'ok', 'texte' => 'Devis calculé.']
+            : null,
     ]);
+});
 
 
+Flight::route('POST /reserver', function () {
+
+    $db = Base::ouvrir();
+    $transactionOuverte = false;
+
+    $saisie = demande();
+    $jour = jourDuFormulaire();
+
+    try {
+
+        $db->exec('BEGIN IMMEDIATE');
+        $transactionOuverte = true;
+
+        $resultat = Devis::devis($db, $saisie, $jour);
+
+        if ($resultat['erreurs'] !== []) {
+
+            $db->exec('ROLLBACK');
+            $transactionOuverte = false;
+
+            page([
+                'saisie' => $saisie,
+                'resultat' => $resultat,
+                'message' => [
+                    'type' => 'erreur',
+                    'texte' => 'Réservation refusée.'
+                ],
+            ]);
+
+            return;
+        }
+        // 4. Enregistrer la réservation
+        $sql = "
+            INSERT INTO reservation (
+                id_bungalow,
+                nom_client,
+                email,
+                arrivee,
+                depart,
+                adultes,
+                enfants,
+                statut,
+                net,
+                taxe,
+                verse,
+                cree_le
+            ) VALUES (
+                :id_bungalow,
+                :nom_client,
+                :email,
+                :arrivee,
+                :depart,
+                :adultes,
+                :enfants,
+                'CONFIRMEE',
+                :net,
+                :taxe,
+                :verse,
+                :cree_le
+            )
+        ";
+
+        $stmt = $db->prepare($sql);
+
+        $stmt->execute([
+            ':id_bungalow' => $saisie['id_bungalow'],
+            ':nom_client' => $saisie['nom_client'],
+            ':email' => $saisie['email'],
+            ':arrivee' => $saisie['arrivee'],
+            ':depart' => $saisie['depart'],
+            ':adultes' => $saisie['adultes'],
+            ':enfants' => $saisie['enfants'],
+            ':net' => $resultat['net'],
+            ':taxe' => $resultat['taxe'],
+            ':verse' => $resultat['verse'],
+            ':cree_le' => $jour
+        ]);
+
+        $db->exec('COMMIT');
+        $transactionOuverte = false;
+
+        page([
+            'saisie' => $saisie,
+            'resultat' => $resultat,
+            'message' => [
+                'type' => 'ok',
+                'texte' => 'Réservation enregistrée avec succès !'
+            ],
+        ]);
+
+    } catch (\Throwable $e) {
+
+        if ($transactionOuverte) {
+            $db->exec('ROLLBACK');
+        }
+
+        page([
+            'saisie' => $saisie,
+            'resultat' => [
+                'erreurs' => ['Une erreur est survenue lors de la réservation.'],
+                'lignes' => [],
+                'detail' => [],
+                'reservable' => false
+            ],
+            'message' => [
+                'type' => 'erreur',
+                'texte' => 'Impossible d’enregistrer la réservation. Vérifie la disponibilité et réessaie.'
+            ],
+        ]);
+    }
 });
 
 //   POST /reserver       enregistre la réservation
