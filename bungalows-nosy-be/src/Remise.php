@@ -4,7 +4,7 @@ namespace Bungalows;
 
 final class Remise
 {
-    public function pourcentageLongueDuree(int $nombreNuit, int $sousTotal): int
+    public function pourcentageLongueDuree(int $nombreNuit): int
     {
 
         if ($nombreNuit >= 14) {
