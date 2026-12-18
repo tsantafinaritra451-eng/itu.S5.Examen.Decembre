@@ -9,7 +9,7 @@
 
 | N° | Date et heure | Niveau | Tâche réalisée | Hash du commit | Jeu d'essai vérifié | Remarque |
 |---|---|---|---|---|---|---|
-| 0 | 18/12 12:05 | 1 | Disponibilité (R2) | `a1b2c3d` | Vanille 2/5 : refus | Oubli de l'arrondi supérieur, corrigé |
+| 0 | 18/12 12:20 | 1 | Disponibilité (R2) | `c1f9fcc` |13 → 15 janvier 2027 Ylang2/0: bungalow pas disponible pour cette date | |
 | 1 | | | | | | |
 | 2 | | | | | | |
 | 3 | | | | | | |
