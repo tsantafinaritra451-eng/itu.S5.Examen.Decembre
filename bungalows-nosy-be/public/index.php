@@ -11,7 +11,6 @@ use Bungalows\Disponibilites;
 
 // À ajouter au niveau 3 : POST /reserver et POST /annuler/@id
 
-Flight::start();
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
