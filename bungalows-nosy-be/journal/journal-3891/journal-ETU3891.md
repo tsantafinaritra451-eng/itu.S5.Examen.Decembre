@@ -2,7 +2,7 @@
 
 **Nom et prénom :** VOHITRINIAVO Tommy Armel
 **Numéro étudiant :** ETU3891
-**Binôme avec :** NOM Prénom (ETU4590)
+**Binôme avec :** RAMAROMANANA Tsanta MAhery Finaritra Ramarofaritra (ETU4590)
 
 ## Mode d'emploi
 
@@ -15,27 +15,29 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 ## Journal
 
-| N° | Date et heure | Niveau | Tâche réalisée | Hash du commit | Jeu d'essai vérifié | Remarque |
-|---|---|---|---|---|---|---|
-| 0 | *(exemple)* 18/12 10h50 | 1 | Contrôle de capacité (R3) | `a1b2c3d` | Vanille 2/5 : refus | Oubli de l'arrondi supérieur, corrigé |
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
+| N°  | Date et heure           | Niveau | Tâche réalisée                              | Hash du commit | Jeu d'essai vérifié                                                                    | Remarque                              |
+| --- | ----------------------- | ------ | ------------------------------------------- | -------------- | -------------------------------------------------------------------------------------- | ------------------------------------- |
+| 0   | *(exemple)* 18/12 10h50 | 1      | Contrôle de capacité (R3)                   | `a1b2c3d`      | Vanille 2/5 : refus                                                                    | Oubli de l'arrondi supérieur, corrigé |
+| 1   | 18/12 11:27             | 1      | Ajout de la validation des dates (R1)       | `9ecf56d`      |                                                                                        |                                       |
+| 2   | 18/12 11:34             | 1      | Ajout du contrôle de durée et d'adulte (R4) | `83b3ff6`      | Vanille 0/1 : un adulte : il faut au moins un adulte                                    |                                       |
+| 3   | 18/12 11:38             | 1      | Ajout du contrôle de capacité (R3)          | `a49e913`      | Vanille 2/5 : capacité : Capacite depasse : 5 places necessaires pour un bungalow de 4 |                                       |
+| 4   | 18/12 11:43             | 1      | function erreurDemande                      | `604ce35`      |                                                                                        |                                       |
+
 
 ## Relectures croisées
 
 À la fin de chaque niveau, relisez le code de votre binôme et notez ici une remarque.
 
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| ------ | --------- | ------------------------ | ------------------- |
+| 1      |           |                          |                     |
+| 2      |           |                          |                     |
+| 3      |           |                          |                     |
 
 ## Étiquettes de fin de niveau posées par moi
 
 | Niveau | Étiquette Git | Hash |
-|---|---|---|
-| 1 | `niveau-1` | |
-| 2 | `niveau-2` | |
-| 3 | `niveau-3` | |
+| ------ | ------------- | ---- |
+| 1      | `niveau-1`    |      |
+| 2      | `niveau-2`    |      |
+| 3      | `niveau-3`    |      |
