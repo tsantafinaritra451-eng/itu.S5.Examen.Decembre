@@ -8,6 +8,7 @@ use Bungalows\Base;
 use Bungalows\Validation;
 use Bungalows\Disponibilites;
 use Bungalows\Devis;
+use Bungalows\Annulation;
 
 
 // À ajouter au niveau 3 : POST /reserver et POST /annuler/@id
@@ -112,6 +113,11 @@ Flight::route('POST /devis', function () {
 });
 
 //   POST /reserver       enregistre la réservation
+
 //   POST /annuler/@id    annule une réservation
+Flight::route('POST /annuler/@id', function ($id) {
+    $resultat = Annulation::annuler(Base::ouvrir(), (int) $id, jourDuFormulaire());
+    page(['message' => $resultat['message']]);
+});
 
 Flight::start();
