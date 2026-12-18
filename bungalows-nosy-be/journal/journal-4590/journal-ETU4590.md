@@ -16,6 +16,10 @@
 | 4 | 18/12 14:36| 2| R11 taxe pour les adultes | `844e23d`|Vanille, 8 → 13 février 2027, faly@exemple.mg, 3 adultes + 1 enfant | |
 | 5 | 18/12 15:14| 2| R12 Acompte | `e28559c`|Baobab, 1er → 11 mars 2027, inconnu, date du jour 2027-02-26 | |
 | 6 | 18/12 16:01| 3| R15 reservation de 02 clients sur même bunglow et le post de reserver(Transaction) | `54ac89c`|j'ai tester 10/08/2027 et 15/08/2027 sur 2 clients lors de la deuxieme ca a donnée Bungalow indisponible : occupé ou fermé sur au moins une nuit de ce séjour. | |
+| 7 | 18/12 16:20| 3| finalisation des journal | `c834342`| | |
+| 8 | 18/12 16:24| 3| envoye de la capture d'ecran de la reservation | `3bba493`| | |
+
+
 
 
 
