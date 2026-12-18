@@ -27,7 +27,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 7   | 18/12 13:07             | 2      | Branchement du devis dans POST /devis                            | `90a58b2`      |                                                                                        |                                       |
 | 8   | 18/12 13:25             | 2      | Journal                                                          | `b20d3f1`      |                                                                                        |                                       |
 | 9   | 18/12 15:25             | 3      | Ajout du calcul de la penalite de l'annulation (R13, R14)        | `a04fc25`      |                                                                                        |                                       |
-| 10  | 18/12 15:30             | 3      | Ajout de la suppression logique et de la route POST /annuler/@id | ``             |                                                                                        |                                       |
+| 10  | 18/12 15:30             | 3      | Ajout de la suppression logique et de la route POST /annuler/@id | `73814ac`      |                                                                                        |                                       |
 
 
 
