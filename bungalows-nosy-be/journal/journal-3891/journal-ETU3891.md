@@ -24,7 +24,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 4   | 18/12 11:43             | 1      | function erreurDemande                           | `604ce35`      |                                                                                        |                                       |
 | 5   | 18/12 12:51             | 2      | Ajout des saisons et du prix d'une nuit (R5, R6) | `96e0214`      |                                                                                        |                                       |
 | 6   | 18/12 12:58             | 2      | Ajout du séjour minimal (R7)                     | `f98f5bd`      |                                                                                        |                                       |
-| 7 | 18/12 13:07 | 2 | Branchement du devis dans POST /devis | 
+| 7   | 18/12 13:07             | 2      | Branchement du devis dans POST /devis            | `90a58b2`      |                                                                                        |                                       |
 
 
 ## Relectures croisées
