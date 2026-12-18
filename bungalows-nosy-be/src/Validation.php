@@ -5,10 +5,10 @@ namespace Bungalows;
 class Validation {
     private const NUITS_MAX = 30;
 
-    public static function datesValides($arrivee , $depart): bool {
+    public static function datesValides(string $arrivee , string $depart): bool {
         return Dates::lire($arrivee) !== null && Dates::lire($depart) !== null;
     }
-    public static function erreurDates($arrivee, $depart , $now): array {
+    public static function erreurDates(string $arrivee, string $depart , string $now): array {
        $erreur = [];
        if($arrivee < $now) {
           $erreur[] = "L'arrivee ne peut pas etre dans le passe";
@@ -18,4 +18,16 @@ class Validation {
        }
        return $erreur;
     }
+
+    public static function erreursDuree(string $arrivee, string $depart, int $adultes) {
+        $erreur = [];
+        if ($depart > $arrivee && Dates::ecartJours($arrivee, $depart) > self::NUITS_MAX) {
+            $erreur[] = "Un sejour dure " .self::NUITS_MAX . " nuits au plus";
+        }
+        if ($adultes < 1) {
+            $erreur[] = "il faut au moins un adulte";
+        }
+        return $erreur;
+    }
+
 }
