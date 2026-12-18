@@ -37,5 +37,26 @@ class Validation {
         }
         return [];
     }
+    public static function erreursDemande(array $demande, ?array $bungalow, string $aujourdhui): array {
+        $arrivee = $demande['arrivee'];
+        $depart = $demande['depart'];
+        if (!self::datesValides($arrivee, $depart)) {
+            return ["Les dates doivent être de vraies dates au format AAAA-MM-JJ."];
+        }
+        $erreurs = array_merge(
+            self::erreurDates($arrivee, $depart, $aujourdhui),
+            self::erreursDuree($arrivee, $depart, $demande['adultes'])
+        );
+
+        if ($demande['enfants'] < 0) {
+            $erreurs[] = "Le nombre d'enfants ne peut pas être négatif.";
+        }
+        if ($bungalow === null) {
+            $erreurs[] = "Ce bungalow n'existe pas.";
+        } else {
+            $erreurs = array_merge($erreurs, self::erreurCapacite($demande['adultes'], $demande['enfants'], (int) $bungalow['capacite']));
+        }
+        return $erreurs;
+    }
 
 }
