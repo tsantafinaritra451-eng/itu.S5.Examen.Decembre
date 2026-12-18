@@ -7,11 +7,11 @@ require __DIR__ . '/../vendor/autoload.php';
 use Bungalows\Base;
 use Bungalows\Validation;
 use Bungalows\Disponibilites;
+use Bungalows\Devis;
 
 
 // À ajouter au niveau 3 : POST /reserver et POST /annuler/@id
 
-Flight::start();
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -97,6 +97,15 @@ Flight::route('POST /devis', function () {
             'reservable' => false, // passera à $erreurs === [] au niveau 3, quand /reserver existera
         ],
         'message' => $erreurs === [] ? ['type' => 'ok', 'texte' => 'Demande acceptable.'] : null,
+    ]);
+
+
+    $saisie = demande();
+    $resultat = Devis::devis(Base::ouvrir(), $saisie, jourDuFormulaire());
+    page([
+        'saisie' => $saisie,
+        'resultat' => $resultat,
+        'message' => $resultat['erreurs'] === [] ? ['type' => 'ok', 'texte' => 'Devis calculé.'] : null,
     ]);
 
 

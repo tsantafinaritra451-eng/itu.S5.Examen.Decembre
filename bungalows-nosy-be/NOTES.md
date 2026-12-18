@@ -1,7 +1,7 @@
 # Notes du binôme
 
-**Binôme :** Prénom NOM (A) et Prénom NOM (B)
-**Groupe / classe :**
+**Binôme :** VOHITRINIAVO Tommy Armel et RAMAROMANANA Tsanta Mahery Finaritra Ramarofaritra
+**Groupe / classe :** p18  Groupe A
 
 ## Répartition du travail
 

@@ -15,13 +15,18 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 ## Journal
 
-| N°  | Date et heure           | Niveau | Tâche réalisée                              | Hash du commit | Jeu d'essai vérifié                                                                    | Remarque                              |
-| --- | ----------------------- | ------ | ------------------------------------------- | -------------- | -------------------------------------------------------------------------------------- | ------------------------------------- |
-| 0   | *(exemple)* 18/12 10h50 | 1      | Contrôle de capacité (R3)                   | `a1b2c3d`      | Vanille 2/5 : refus                                                                    | Oubli de l'arrondi supérieur, corrigé |
-| 1   | 18/12 11:27             | 1      | Ajout de la validation des dates (R1)       | `9ecf56d`      |                                                                                        |                                       |
-| 2   | 18/12 11:34             | 1      | Ajout du contrôle de durée et d'adulte (R4) | `83b3ff6`      | Vanille 0/1 : un adulte : il faut au moins un adulte                                    |                                       |
-| 3   | 18/12 11:38             | 1      | Ajout du contrôle de capacité (R3)          | `a49e913`      | Vanille 2/5 : capacité : Capacite depasse : 5 places necessaires pour un bungalow de 4 |                                       |
-| 4   | 18/12 11:43             | 1      | function erreurDemande                      | `604ce35`      |                                                                                        |                                       |
+| N°  | Date et heure           | Niveau | Tâche réalisée                                   | Hash du commit | Jeu d'essai vérifié                                                                    | Remarque                              |
+| --- | ----------------------- | ------ | ------------------------------------------------ | -------------- | -------------------------------------------------------------------------------------- | ------------------------------------- |
+| 0   | *(exemple)* 18/12 10h50 | 1      | Contrôle de capacité (R3)                        | `a1b2c3d`      | Vanille 2/5 : refus                                                                    | Oubli de l'arrondi supérieur, corrigé |
+| 1   | 18/12 11:27             | 1      | Ajout de la validation des dates (R1)            | `9ecf56d`      |                                                                                        |                                       |
+| 2   | 18/12 11:34             | 1      | Ajout du contrôle de durée et d'adulte (R4)      | `83b3ff6`      | Vanille 0/1 : un adulte : il faut au moins un adulte                                   |                                       |
+| 3   | 18/12 11:38             | 1      | Ajout du contrôle de capacité (R3)               | `a49e913`      | Vanille 2/5 : capacité : Capacite depasse : 5 places necessaires pour un bungalow de 4 |                                       |
+| 4   | 18/12 11:43             | 1      | function erreurDemande                           | `604ce35`      |                                                                                        |                                       |
+| 5   | 18/12 12:51             | 2      | Ajout des saisons et du prix d'une nuit (R5, R6) | `96e0214`      |                                                                                        |                                       |
+| 6   | 18/12 12:58             | 2      | Ajout du séjour minimal (R7)                     | `f98f5bd`      |                                                                                        |                                       |
+| 7   | 18/12 13:07             | 2      | Branchement du devis dans POST /devis            | `90a58b2`      |                                                                                        |                                       |
+| 8   | 18/12 13:25             | 2      | Journal                                          | `b20d3f1`      |                                                                                        |                                       | 
+
 
 
 ## Relectures croisées
