@@ -26,7 +26,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 6   | 18/12 12:58             | 2      | Ajout du séjour minimal (R7)                                     | `f98f5bd`      | saison du 2027-09-15 = 150                                                             |                                       |
 | 7   | 18/12 13:07             | 2      | Branchement du devis dans POST /devis                            | `90a58b2`      |                                                                                        |                                       |
 | 8   | 18/12 13:25             | 2      | Journal                                                          | `b20d3f1`      |                                                                                        |                                       |
-| 9   | 18/12 15:25             | 3      | Ajout du calcul de la penalite de l'annulation (R13, R14)        | `a04fc25`      |                                                                                        |                                       |
+| 9   | 18/12 15:25             | 3      | Ajout du calcul de la penalite de l'annulation (R13, R14)        | `a04fc25`      | Rakoto (Ylang, 10 → 14 janvier 2027 ) : Réservation n° 3 annulée (23 jours avant l'arrivée, pénalité 0 %). Pénalité : 0 Ar, remboursement : 137 000 Ar, reste dû : 0 Ar                                                  |                                       |
 | 10  | 18/12 15:30             | 3      | Ajout de la suppression logique et de la route POST /annuler/@id | `73814ac`      |                                                                                        |                                       |
 
 
