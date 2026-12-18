@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | 0 | 18/12 12:20 | 1 | Disponibilité (R2) | `c1f9fcc` |13 → 15 janvier 2027 Ylang2/0: bungalow pas disponible pour cette date | |
 | 1 | 18/12 13:44|2 | Remise R8| `26e443f`| | |
-| 2 | | | | | | |
+| 2 |18/12 14:05 |2 | Fidélité du client |`49f2c50` | | |
 | 3 | | | | | | |
 
 ## Relectures croisées

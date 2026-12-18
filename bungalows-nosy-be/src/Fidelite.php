@@ -13,7 +13,7 @@ final class Fidelite
         $this->pdo = $pdo;
     }
 
-    public function remise(
+    public function pourcentageFidelite(
         string $email,
         string $arrivee,
         string $depart,
