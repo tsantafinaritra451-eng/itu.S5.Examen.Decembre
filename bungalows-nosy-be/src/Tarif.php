@@ -47,4 +47,29 @@ class Tarif {
         }
         return $total;
     }
+    public static function sejourMinimal(string $arrivee, string $depart): int
+    {
+        $minimum = 1;
+        foreach (Dates::nuits($arrivee, $depart) as $nuit) {
+            $md = substr($nuit, 5);
+            if ($md >= '12-24' || $md <= '01-01') {
+                return 5;
+            }
+            if (self::estHauteSaison($nuit)) {
+                $minimum = 3;
+            }
+        }
+        return $minimum;
+    }
+    
+    public static function erreursSejourMinimal(string $arrivee, string $depart): array
+    {
+        $minimum = self::sejourMinimal($arrivee, $depart);
+        $nuits = Dates::ecartJours($arrivee, $depart);
+        if ($nuits >= $minimum) {
+            return [];
+        }
+        $periode = $minimum === 5 ? 'Noël et Nouvel An' : 'la haute saison';
+        return ["Séjour minimal de $minimum nuits pour $periode (ce séjour en compte $nuits)."];
+    }
 }
